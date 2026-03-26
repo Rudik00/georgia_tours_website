@@ -1,0 +1,569 @@
+/* ==========================================
+   БАЗОВЫЕ СТИЛИ
+   ========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+/* ==========================================
+   ГЛАВНАЯ СТРАНИЦА - БАННЕР (HERO)
+   ========================================== */
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-title {
+    font-size: 60px;
+    color: white;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    text-align: center;
+    font-weight: 700;
+}
+
+/* ==========================================
+   СЕКЦИИ (ОБЩИЕ СТИЛИ)
+   ========================================== */
+
+.section-title {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #222;
+    font-weight: 600;
+}
+
+/* ==========================================
+   СЕКЦИЯ ТУРОВ (GRID)
+   ========================================== */
+
+.tours-section {
+    padding: 80px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tours-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.tour-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+}
+
+.tour-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.tour-card-image {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.tour-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.tour-card:hover .tour-card-image img {
+    transform: scale(1.05);
+}
+
+.tour-location {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.tour-card-content {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.tour-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.tour-description {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+.tour-start {
+    color: #27ae60;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ==========================================
+   СЕКЦИЯ КОНТАКТОВ
+   ========================================== */
+
+.contacts-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.contacts-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+.contact-item {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+}
+
+.contact-item h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.contact-item a {
+    color: white;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+.contact-item a:hover {
+    opacity: 0.8;
+}
+
+/* ==========================================
+   ПОДВАЛ (FOOTER)
+   ========================================== */
+
+.footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* ==========================================
+   СТРАНИЦА ТУРА - КНОПКА НАЗАД
+   ========================================== */
+
+.back-button-container {
+    padding: 20px 40px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.back-button {
+    display: inline-block;
+    background: #667eea;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.back-button:hover {
+    background: #764ba2;
+}
+
+/* ==========================================
+   СТРАНИЦА ТУРА - ГАЛЕРЕЯ
+   ========================================== */
+
+.gallery-section {
+    padding: 80px 40px;
+    text-align: center;
+    background: white;
+}
+
+.tour-page-title {
+    font-size: 45px;
+    margin-bottom: 40px;
+    color: #222;
+    font-weight: 600;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-item {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: scale(1.02);
+}
+
+/* ==========================================
+   СТРАНИЦА ТУРА - ОПИСАНИЕ С ФОТО
+   ========================================== */
+
+.description-section {
+    padding: 80px 40px;
+    background: white;
+}
+
+.content-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.description-block {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 80px;
+    align-items: center;
+}
+
+.description-block.reverse {
+    direction: rtl;
+}
+
+.description-block.reverse .text-content,
+.description-block.reverse .image-content {
+    direction: ltr;
+}
+
+.text-content h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #222;
+    font-weight: 600;
+}
+
+.text-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555;
+}
+
+.image-content {
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.image-content img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ==========================================
+   КОНТАКТЫ НА СТРАНИЦЕ ТУРА
+   ========================================== */
+
+.tour-contacts {
+    background: #f0f0f0;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 60px;
+}
+
+.tour-contacts h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.tour-contacts a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.tour-contacts a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================
+   СЕКЦИЯ ТРАНСПОРТА
+   ========================================== */
+
+.vehicle-section {
+    padding: 80px 40px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.vehicle-section h2 {
+    font-size: 35px;
+    margin-bottom: 40px;
+    text-align: center;
+    color: #222;
+    font-weight: 600;
+}
+
+.vehicle-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.vehicle-image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.vehicle-text {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* ==========================================
+   СЕКЦИЯ "ПОЧЕМУ МЫ ЛУЧШЕ"
+   ========================================== */
+
+.why-us-section {
+    padding: 80px 40px;
+    background: white;
+}
+
+.why-us-section h2 {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 50px;
+    color: #222;
+    font-weight: 600;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto 60px;
+}
+
+.benefit-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 30px;
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+}
+
+.benefit-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.benefit-card p {
+    font-size: 14px;
+    opacity: 0.95;
+}
+
+/* ==========================================
+   ФИНАЛЬНЫЕ КОНТАКТЫ
+   ========================================== */
+
+.final-contacts {
+    background: #f0f0f0;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.final-contacts h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.final-contacts p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555;
+}
+
+.final-contacts a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.final-contacts a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================
+   АДАПТИВНЫЙ ДИЗАЙН (для мобильных)
+   ========================================== */
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 36px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .tours-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .description-block {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .description-block.reverse {
+        direction: ltr;
+    }
+
+    .vehicle-content {
+        grid-template-columns: 1fr;
+    }
+
+    .tour-page-title {
+        font-size: 28px;
+    }
+
+    .text-content h2 {
+        font-size: 22px;
+    }
+
+    .tours-section,
+    .description-section,
+    .gallery-section,
+    .vehicle-section,
+    .why-us-section {
+        padding: 40px 20px;
+    }
+
+    .back-button-container {
+        padding: 15px 20px;
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        height: 300px;
+    }
+
+    .hero-title {
+        font-size: 24px;
+    }
+
+    .section-title {
+        font-size: 22px;
+    }
+
+    .tour-page-title {
+        font-size: 22px;
+    }
+
+    .contacts-container {
+        grid-template-columns: 1fr;
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+}
